@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Churn Prediction</title>
+</head>
+<body>
+  <h2>Churn Prediction Form</h2>
+  <form id="churnForm">
+    <label>CustomerID: <input type="number" name="CustomerID"></label><br>
+    <label>Tenure: <input type="number" name="Tenure" required></label><br>
+    <label>Preferred Login Device: <input type="text" name="PreferredLoginDevice" required></label><br>
+    <label>City Tier: <input type="number" name="CityTier" required></label><br>
+    <label>Warehouse To Home: <input type="number" step="0.1" name="WarehouseToHome" required></label><br>
+    <label>Preferred Payment Mode: <input type="text" name="PreferredPaymentMode" required></label><br>
+    <label>Gender: <input type="text" name="Gender" required></label><br>
+    <label>Hour Spend On App: <input type="number" step="0.1" name="HourSpendOnApp" required></label><br>
+    <label>Number Of Device Registered: <input type="number" name="NumberOfDeviceRegistered" required></label><br>
+    <label>Prefered Order Category: <input type="text" name="PreferedOrderCat" required></label><br>
+    <label>Satisfaction Score: <input type="number" name="SatisfactionScore" required></label><br>
+    <label>Marital Status: <input type="text" name="MaritalStatus" required></label><br>
+    <label>Number Of Address: <input type="number" name="NumberOfAddress" required></label><br>
+    <label>Complain (0/1): <input type="number" name="Complain" required></label><br>
+    <label>Order Amount Hike From Last Year: <input type="number" step="0.1" name="OrderAmountHikeFromlastYear" required></label><br>
+    <label>Coupon Used: <input type="number" name="CouponUsed" required></label><br>
+    <label>Order Count: <input type="number" name="OrderCount" required></label><br>
+    <label>Day Since Last Order: <input type="number" name="DaySinceLastOrder" required></label><br>
+    <label>Cashback Amount: <input type="number" step="0.1" name="CashbackAmount" required></label><br>
+    <button type="submit">Predict</button>
+  </form>
+
+  <h3 id="result"></h3>
+
+  <script src="script.js"></script>
+</body>
+</html>
