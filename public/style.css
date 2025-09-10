@@ -1,0 +1,75 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 2rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    line-height: 1.6;  /* Added for better text spacing */
+    flex-direction: column;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: #333;
+    text-align: center;
+    margin-bottom: 2rem;  /* Increased bottom margin */
+}
+
+h3 {
+    text-align: center;
+    color: #0066cc;
+    margin-top: 1rem;  /* Increased top margin */
+    margin-bottom: 2rem; /* Added bottom margin */
+}
+
+/* Form container */
+form {
+    background-color: #fff;
+    padding: 35px 40px;  /* Increased vertical padding */
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    max-width: 500px;
+    width: 100%;
+    margin: 2rem 0;
+}
+
+/* Form fields */
+label {
+    display: block;
+    margin-bottom: 15px;  /* Increased margin */
+    font-weight: bold;
+    color: #555;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px 12px;  /* Increased padding */
+    margin-top: 8px;     /* Increased margin */
+    margin-bottom: 25px; /* Increased margin */
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Submit button */
+button {
+    width: 100%;
+    padding: 12px;      /* Increased padding */
+    background-color: #0066cc;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;   /* Added top margin */
+}
+
+button:hover {
+    background-color: #004a99;
+}
